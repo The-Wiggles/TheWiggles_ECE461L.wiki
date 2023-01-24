@@ -12,6 +12,7 @@ issues per sprint
 * Jira, Discord
 
 ### Implementation Methodology
+No clue
 
 ### R1-2 features on a board, initial work items, etc
 Link Jira here?
