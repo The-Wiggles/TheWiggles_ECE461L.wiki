@@ -15,7 +15,7 @@ issues per sprint
 No clue
 
 ### R1-2 features on a board, initial work items, etc
-Using [Jira](https://wiggles-461l.atlassian.net/jira/software/projects/ETP/boards/1)
+Using [Jira](https://wiggles-461l.atlassian.net/jira/software/projects/ETP/code)
 
 ### High Level Sketch
 [High Level Sketch](https://docs.google.com/presentation/d/1fjVYd2UJoAzVnjO9JJbd0wI-OBq_0b8WokK3iRWcVDQ/edit?usp=sharing)
