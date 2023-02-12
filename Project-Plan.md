@@ -18,4 +18,5 @@ No clue
 Using [Jira](https://wiggles-461l.atlassian.net/jira/software/projects/ETP/code)
 
 ### R1-3 High Level Sketch
-![HighLevelSketch drawio](https://user-images.githubusercontent.com/38735660/218290129-4addb39c-6238-4428-9ed3-a5c58a67b06a.png)
+![HighLevelSketch](https://user-images.githubusercontent.com/38735660/218291332-b2440cd3-c565-4c4a-bd8d-e56bf5f75189.png)
+
