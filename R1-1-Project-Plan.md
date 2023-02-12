@@ -5,11 +5,11 @@
 * Austin King
 * Jared Kinneer
 
-### Sprint Velocity
-issues per sprint
-
 ### Collaboration Tools
 * Jira, Discord, GitHub
+
+### Sprint Velocity
+* 10 issues per sprint, 1 sprint per week
 
 ### Implementation Methodology
 Prepare: Research tools
