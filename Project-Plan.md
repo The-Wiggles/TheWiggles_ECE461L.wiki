@@ -12,11 +12,11 @@
 * 10 issues per sprint, 1 sprint per week
 
 ### Implementation Methodology
-Prepare: Research tools
-Plan: Assign roles and divide labor
-Design: sketches, scratch implementation
-Validate: integration testing, unit testing, functional testing
-Deploy: release final project
+* Prepare: Research tools
+* Plan: Assign roles and divide labor
+* Design: sketches, scratch implementation
+* Validate: integration testing, unit testing, functional testing
+* Deploy: release final project
 
 ### R1-2 features on a board, initial work items, etc
 Using [Jira](https://wiggles-461l.atlassian.net/jira/software/projects/ETP/code) and GitHub Issues
