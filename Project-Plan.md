@@ -9,7 +9,7 @@
 issues per sprint
 
 ### Collaboration Tools
-* Jira, Discord
+* Jira, Discord, GitHub
 
 ### Implementation Methodology
 Prepare: Research tools
