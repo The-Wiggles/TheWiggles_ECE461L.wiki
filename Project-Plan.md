@@ -12,7 +12,11 @@ issues per sprint
 * Jira, Discord
 
 ### Implementation Methodology
-No clue
+Prepare: Research tools
+Plan: Assign roles and divide labor
+Design: sketches, scratch implementation
+Validate: integration testing, unit testing, functional testing
+Deploy: release final project
 
 ### R1-2 features on a board, initial work items, etc
 Using [Jira](https://wiggles-461l.atlassian.net/jira/software/projects/ETP/code)
