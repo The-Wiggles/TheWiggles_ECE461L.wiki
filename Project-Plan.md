@@ -19,7 +19,7 @@
 * Deploy: release final project
 
 ### R1-2 features on a board, initial work items, etc
-Using [Jira](https://wiggles-461l.atlassian.net/jira/software/projects/ETP/code) | Screenshot below:
+Using [Jira](https://wiggles-461l.atlassian.net/jira/software/projects/ETP/boards/1/backlog) | Screenshot below:
 ![BacklogScreenshot](https://user-images.githubusercontent.com/38735660/218343545-61daa2aa-3a88-45a9-8e64-4f00cae660a5.png)
 
 
